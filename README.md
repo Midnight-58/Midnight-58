@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=B57EDC&center=true&vCenter=true&width=600&lines=Desenvolvedora+Backend;Sistemas+e+integra%C3%A7%C3%A3o+com+bancos+de+dados" alt="Desenvolvedora Backend" />
+  <img src="marquee.svg" alt="Desenvolvedora Backend - Sistemas e integração com bancos de dados" width="100%">
 </p>
 
 
