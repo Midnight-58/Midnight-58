@@ -1,16 +1,29 @@
-## Hi there 👋
+<p align="center">
+  <img src="lirio2.gif" alt="Lírios-aranha florescendo" width="100%">
+</p>
 
-<!--
-**Midnight-58/Midnight-58** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h1 align="center"> Olá, eu sou Rebeka Tavares.</h1>
 
-Here are some ideas to get you started:
+<p align="center">
+  Desenvolvedora de backend, sistemas e com conhecimento em bancos de dados.
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🛠️ Tecnologias
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=php,js,c,cpp,mysql,mariadb&theme=dark" />
+</p>
+
+## 📊 Estatísticas
+
+<p align="left">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Midnight-58&show_icons=true&theme=dracula&hide_border=true" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Midnight-58&layout=compact&theme=dracula&hide_border=true" />
+</p>
+
+## 📫 Contato
+
+[![GitHub](https://img.shields.io/badge/GitHub-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Midnight-58)
+[![Email](https://img.shields.io/badge/Email-9B59B6?style=for-the-badge&logo=gmail&logoColor=white)](mailto:Midnight587703@gmail.com)
