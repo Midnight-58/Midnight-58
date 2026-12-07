@@ -27,4 +27,4 @@
 [![GitHub](https://img.shields.io/badge/GitHub-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Midnight-58)
 [![Email](https://img.shields.io/badge/Email-9B59B6?style=for-the-badge&logo=gmail&logoColor=white)](mailto:Midnight587703@gmail.com)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=2d1b4e,6a0dad,b57edc&height=120&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2d1b4e,50:6a0dad,100:d8b4fe&height=120&section=footer" width="100%"/>
