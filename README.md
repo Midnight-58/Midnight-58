@@ -5,7 +5,7 @@
 <h1 align="center"> Olá, eu sou Rebeka Tavares.</h1>
 
 <p align="center">
-  Desenvolvedora de backend, sistemas e com conhecimento em bancos de dados.
+  Desenvolvedora Backend, com foco no desenvolvimento de sistemas e integração com bancos de dados.
 </p>
 
 ---
@@ -16,12 +16,6 @@
   <img src="https://skillicons.dev/icons?i=php,js,c,cpp,mysql,mariadb&theme=dark" />
 </p>
 
-## 📊 Estatísticas
-
-<p align="left">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Midnight-58&show_icons=true&theme=dracula&hide_border=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Midnight-58&layout=compact&theme=dracula&hide_border=true" />
-</p>
 
 ## 📫 Contato
 
