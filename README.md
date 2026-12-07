@@ -2,7 +2,13 @@
   <img src="lua.jpg" width="100%">
 </p>
 
-<h1 align="center"> Olá, eu sou Rebeka Tavares.</h1>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=32&pause=1000&color=D8B4FE&center=true&vCenter=true&width=700&lines=Ol%C3%A1%2C+eu+sou+Rebeka+Tavares" alt="Olá, eu sou Rebeka Tavares" />
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=B57EDC&center=true&vCenter=true&width=600&lines=Desenvolvedora+Backend;Sistemas+e+integra%C3%A7%C3%A3o+com+bancos+de+dados" alt="Desenvolvedora Backend" />
+</p>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=B57EDC&center=true&vCenter=true&width=600&lines=Desenvolvedora+Backend;Sistemas+e+integra%C3%A7%C3%A3o+com+bancos+de+dados" alt="Desenvolvedora Backend" />
