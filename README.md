@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="glicinia.jpg" alt="Lírios-aranha florescendo" width="100%">
+  <img src="lirio2.gif" alt="Lírios-aranha florescendo" width="100%">
 </p>
 
 <h1 align="center"> Olá, eu sou Rebeka Tavares.</h1>
