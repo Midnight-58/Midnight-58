@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="cat2.jpg" alt="Gatinho-dormindo" width="50%">
+  <img src="lua.jpg" width="50%">
 </p>
 
 <h1 align="center"> Olá, eu sou Rebeka Tavares.</h1>
